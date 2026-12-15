@@ -7,7 +7,7 @@ document.addEventListener('DOMContentLoaded', () => {
             image: "amarca.png", 
             rating: "5.0",
             ratingText: "Leitura Altamente Recomendada",
-            desc: "Uma imersão profunda na revelação desta profecia, capaz de surpreendê-lo ao mostrar que essa realidade já começa a se manifestar diante dos seus olhos, sem qualquer sensacionalismo, mas uma realidade concreta, perceptível a todos os que observam com atenção e discernimento.",
+            desc: "Essa profecia pode já estar se cumprindo diante de você. Este livro mergulha na revelação, sem sensacionalismo e sem alarmismo. Ele mostra uma realidade concreta, que enxerga quem observa com atenção e discernimento.",
             links: [
                 { name: "Comprar na Amazon", url: "https://www.amazon.com.br/dp/6562255465" },
                 { name: "Comprar no Kindle", url: "https://www.amazon.com.br/dp/B0HFV69VLF" },
@@ -20,7 +20,7 @@ document.addEventListener('DOMContentLoaded', () => {
             image: "AoPoTornaras.jpg", 
             rating: "5.0",
             ratingText: "Leitura Altamente Recomendada",
-            desc: "Minha própria experiência com o luto me levou a escrever este livro. <b>Não é você que vira pó... é o seu corpo</b>. Este livro é um convite para uma reflexão honesta e profunda sobre o luto, por um olhar teológico e transformador.",
+            desc: "Foi o meu próprio luto que me levou a escrever este livro. Você não vira pó. Quem vira pó é o seu corpo. Esta obra é um convite a uma reflexão honesta e profunda sobre a perda, a partir de um olhar teológico que consola e transforma.",
             links: [
                 { name: "Comprar na UICLAP", url: "https://loja.uiclap.com/titulo/ua200266/" },
                 { name: "Comprar na Apice", url: "https://apicebooks.com/livro/ao-po-tornaras" }
@@ -41,7 +41,7 @@ document.addEventListener('DOMContentLoaded', () => {
             image: "capa-crendices.jpeg", 
             rating: "5.0",
             ratingText: "Leitura Altamente Recomendada",
-            desc: "Este livro convida o leitor a distinguir a Fé Verdadeira das crenças e crendices que, embora revestidas de linguagem religiosa, podem transformar a espiritualidade em medo, fórmulas ou tentativas de controlar o invisível.",
+            desc: "Fé não se fabrica. Ela se pede a Deus. Muita coisa que carrega vocabulário religioso é só crença, e algumas são só crendice. Este livro mostra a diferença entre fé, crenças, crendices, superstições e heresias, para você saber em que está apoiando a sua vida espiritual.",
             links:  [
                 { name: "Comprar na UICLAP", url: "https://loja.uiclap.com/titulo/ua215711/" }
             ]
