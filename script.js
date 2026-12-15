@@ -83,7 +83,7 @@ document.addEventListener('DOMContentLoaded', () => {
             image: "2witnesses.jpeg", 
             rating: "5.0",
             ratingText: "Leitura Altamente Recomendada",
-            desc: "As testemunhas não são duas pessoas que voltam no fim dos tempos. Esta obra propõe um novo entendimento sobre essa profecia. <b>Prepare-se para uma descoberta surpreendente</b>.",
+            desc: "E se as duas testemunhas não forem duas pessoas que voltarão no fim dos tempos? Esta obra propõe um novo entendimento dessa profecia. Prepare-se para uma descoberta surpreendente.",
             links: []
         },
         { 
