@@ -27,6 +27,26 @@ document.addEventListener('DOMContentLoaded', () => {
             ]
         },
         { 
+            title: "Apostasia", 
+            image: "Apostasia.jpg", 
+            rating: "5.0",
+            ratingText: "Leitura Altamente Recomendada",
+            desc: "A apostasia pode ser o maior termômetro profético da volta de Cristo e do limite da incredulidade humana. Quando o mundo e a Igreja se afastam do Criador, a humanidade perde o fundamento da própria vida como a conhecemos. <b>Já estamos vivendo a Apostasia?</b>",
+            links: [
+		{ name: "Comprar na UICLAP", url: "https://loja.uiclap.com/titulo/ua215727/" }
+	    ]
+        },
+        { 
+            title: "Fé, Crenças & Crendices", 
+            image: "capa-crendices.jpeg", 
+            rating: "5.0",
+            ratingText: "Leitura Altamente Recomendada",
+            desc: "Este livro convida o leitor a distinguir a Fé Verdadeira das crenças e crendices que, embora revestidas de linguagem religiosa, podem transformar a espiritualidade em medo, fórmulas ou tentativas de controlar o invisível.",
+            links:  [
+                { name: "Comprar na UICLAP", url: "https://loja.uiclap.com/titulo/ua215711/" }
+            ]
+        },
+        { 
             title: "Alma é para o corpo, Espírito é para Deus", 
             image: "alma_I.png", 
             rating: "5.0",
@@ -49,26 +69,6 @@ document.addEventListener('DOMContentLoaded', () => {
             ratingText: "Leitura Altamente Recomendada",
             desc: "Cristianismo, Catolicismo, Islamismo. Muito além de uma simples palavra que termina em -ismo, vamos observar a estrutura organizada de pensamentos, valores e convicções que pretende explicar a realidade, orientar condutas e legitimar sua própria ideologia. <b>Todo 'ismo' promete segurança e, quase sempre, entrega uma jaula</b>.",
             links: []
-        },
-        { 
-            title: "Apostasia", 
-            image: "Apostasia.jpg", 
-            rating: "5.0",
-            ratingText: "Leitura Altamente Recomendada",
-            desc: "A apostasia pode ser o maior termômetro profético da volta de Cristo e do limite da incredulidade humana. Quando o mundo e a Igreja se afastam do Criador, a humanidade perde o fundamento da própria vida como a conhecemos. <b>Já estamos vivendo a Apostasia?</b>",
-            links: [
-		{ name: "Comprar na UICLAP", url: "https://loja.uiclap.com/titulo/ua215727/" }
-	    ]
-        },
-        { 
-            title: "Fé, Crenças & Crendices", 
-            image: "capa-crendices.jpeg", 
-            rating: "5.0",
-            ratingText: "Leitura Altamente Recomendada",
-            desc: "Este livro convida o leitor a distinguir a Fé Verdadeira das crenças e crendices que, embora revestidas de linguagem religiosa, podem transformar a espiritualidade em medo, fórmulas ou tentativas de controlar o invisível.",
-            links:  [
-                { name: "Comprar na UICLAP", url: "https://loja.uiclap.com/titulo/ua215711/" }
-            ]
         },
         { 
             title: "O Livro das Perguntas Difíceis da Fé", 
