@@ -59,7 +59,7 @@ document.addEventListener('DOMContentLoaded', () => {
             image: "capa2.jpeg", 
             rating: "5.0",
             ratingText: "Leitura Altamente Recomendada",
-            desc: "<b>Para escapar da segunda morte, é necessário nascer de novo</b>. A primeira morte apenas devolve o nosoo corpo ao pó; mas a segunda é o destino final de quem desfrutou da vida plenamente sem nascer de novo. Esta obra se propõe a esclarecer essa decisão pessoal e definitiva.",
+            desc: "A primeira morte apenas devolve o seu corpo ao pó da terra, de onde veio. A segunda morte é o destino eterno de quem <b>aproveitou a vida inteira sem nascer de novo</b>. Esta obra te ajudará a tomar a decisão mais importante da sua vida.",
             links: []
         },
         { 
@@ -67,7 +67,7 @@ document.addEventListener('DOMContentLoaded', () => {
             image: "ismos.png", 
             rating: "5.0",
             ratingText: "Leitura Altamente Recomendada",
-            desc: "Cristianismo, Catolicismo, Islamismo. Muito além de uma simples palavra que termina em -ismo, vamos observar a estrutura organizada de pensamentos, valores e convicções que pretende explicar a realidade, orientar condutas e legitimar sua própria ideologia. <b>Todo 'ismo' promete segurança e, quase sempre, entrega uma jaula</b>.",
+            desc: "Cristianismo, Catolicismo, Islamismo. Muito mais do que um simples sufixo, um 'ismo' é a estrutura organizada de pensamentos, valores e convicções que pretende explicar a realidade, orientar condutas e legitimar sua própria ideologia. Todo 'ismo' promete segurança e, quase sempre, entrega uma jaula.",
             links: []
         },
         { 
