@@ -9,10 +9,10 @@ document.addEventListener('DOMContentLoaded', () => {
             ratingText: "Leitura Altamente Recomendada",
             desc: "Uma imersão profunda na revelação desta profecia, capaz de surpreendê-lo ao mostrar que essa realidade já começa a se manifestar diante dos seus olhos, sem qualquer sensacionalismo, mas uma realidade concreta, perceptível a todos os que observam com atenção e discernimento.",
             links: [
-                { name: "Amazon", url: "https://www.amazon.com.br/dp/6562255465" },
-                { name: "Kindle", url: "https://www.amazon.com.br/dp/B0HFV69VLF" },
-                { name: "Apice", url: "https://apicebooks.com/livro/a-marca-da-besta" },
-		{ name: "UICLAP", url: "https://loja.uiclap.com/titulo/ua195304" }
+                { name: "Comprar na Amazon", url: "https://www.amazon.com.br/dp/6562255465" },
+                { name: "Comprar no Kindle", url: "https://www.amazon.com.br/dp/B0HFV69VLF" },
+                { name: "Comprar na Apice", url: "https://apicebooks.com/livro/a-marca-da-besta" },
+		{ name: "Comprar na UICLAP", url: "https://loja.uiclap.com/titulo/ua195304" }
             ]
         },
         { 
@@ -22,8 +22,8 @@ document.addEventListener('DOMContentLoaded', () => {
             ratingText: "Leitura Altamente Recomendada",
             desc: "Minha própria experiência com o luto me levou a escrever este livro. <b>Não é você que vira pó... é o seu corpo</b>. Este livro é um convite para uma reflexão honesta e profunda sobre o luto, por um olhar teológico e transformador.",
             links: [
-                { name: "UICLAP", url: "https://loja.uiclap.com/titulo/ua200266/" },
-                { name: "Apice", url: "https://apicebooks.com/livro/ao-po-tornaras" }
+                { name: "Comprar na UICLAP", url: "https://loja.uiclap.com/titulo/ua200266/" },
+                { name: "Comprar na Apice", url: "https://apicebooks.com/livro/ao-po-tornaras" }
             ]
         },
         { 
@@ -57,7 +57,7 @@ document.addEventListener('DOMContentLoaded', () => {
             ratingText: "Leitura Altamente Recomendada",
             desc: "A apostasia pode ser o maior termômetro profético da volta de Cristo e do limite da incredulidade humana. Quando o mundo e a Igreja se afastam do Criador, a humanidade perde o fundamento da própria vida como a conhecemos. <b>Já estamos vivendo a Apostasia?</b>",
             links: [
-		{ name: "UICLAP", url: "https://loja.uiclap.com/titulo/ua215727/" }
+		{ name: "Comprar na UICLAP", url: "https://loja.uiclap.com/titulo/ua215727/" }
 	    ]
         },
         { 
@@ -67,7 +67,7 @@ document.addEventListener('DOMContentLoaded', () => {
             ratingText: "Leitura Altamente Recomendada",
             desc: "Este livro convida o leitor a distinguir a Fé Verdadeira das crenças e crendices que, embora revestidas de linguagem religiosa, podem transformar a espiritualidade em medo, fórmulas ou tentativas de controlar o invisível.",
             links:  [
-                { name: "UICLAP", url: "https://loja.uiclap.com/titulo/ua215711/" }
+                { name: "Comprar na UICLAP", url: "https://loja.uiclap.com/titulo/ua215711/" }
             ]
         },
         { 
