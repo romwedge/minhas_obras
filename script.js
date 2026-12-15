@@ -31,7 +31,7 @@ document.addEventListener('DOMContentLoaded', () => {
             image: "Apostasia.jpg", 
             rating: "5.0",
             ratingText: "Leitura Altamente Recomendada",
-            desc: "A apostasia pode ser o maior termômetro profético da volta de Cristo e do limite da incredulidade humana. Quando o mundo e a Igreja se afastam do Criador, a humanidade perde o fundamento da própria vida como a conhecemos. <b>Já estamos vivendo a Apostasia?</b>",
+            desc: "A apostasia é o maior termômetro profético da incredulidade humana e da volta de Cristo. Quando a própria Igreja se afasta do Criador, é um forte sinal dos tempos do fim. <b>Já estamos vivendo a Apostasia?</b>",
             links: [
 		{ name: "Comprar na UICLAP", url: "https://loja.uiclap.com/titulo/ua215727/" }
 	    ]
@@ -41,7 +41,7 @@ document.addEventListener('DOMContentLoaded', () => {
             image: "capa-crendices.jpeg", 
             rating: "5.0",
             ratingText: "Leitura Altamente Recomendada",
-            desc: "Fé não se fabrica. Ela se pede a Deus. Muita coisa que carrega vocabulário religioso é só crença, e algumas são só crendice. Este livro mostra a diferença entre fé, crenças, crendices, superstições e heresias, para você saber em que está apoiando a sua vida espiritual.",
+            desc: "Fé não se fabrica, se pede a Deus. Muita coisa que carrega vocabulário religioso é só crença, e algumas são só crendice. Conheça a diferença entre fé, crenças, crendices, superstições e heresias.",
             links:  [
                 { name: "Comprar na UICLAP", url: "https://loja.uiclap.com/titulo/ua215711/" }
             ]
@@ -51,7 +51,7 @@ document.addEventListener('DOMContentLoaded', () => {
             image: "alma_I.png", 
             rating: "5.0",
             ratingText: "Leitura Altamente Recomendada",
-            desc: "Você ainda confunde alma com espírito? Este livro trará clareza sobre o que cada um faz em você. Depois deste livro, sua maneira de orar e de se relacionar com Deus e com o mundo ao seu redor, mudará para sempre. <b>Você precisa ler este livro</b>.",
+            desc: "Você ainda confunde alma com espírito? Este livro trará clareza sobre o que cada um faz em você. Depois dessa leitura, sua maneira de orar e de se relacionar com Deus e com o mundo, mudará para sempre.",
             links: []
         },
         { 
